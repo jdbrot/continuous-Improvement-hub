@@ -21,3 +21,22 @@ h1,h2{font-weight:700;line-height:1.12;letter-spacing:-.035em}
 .hero-visual p{font-size:1.15rem}
 @media(max-width:600px){h1{font-size:3.05rem}}
 @media(max-width:380px){.hero h1,.tool-hero h1{font-size:clamp(2.15rem,10vw,2.7rem);overflow-wrap:anywhere}.hero-copy,.tool-hero>div{min-width:0}}
+
+/* Homepage: orient readers before introducing the tools. */
+.home-intro,.practice-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(32px,5vw,76px);align-items:start;padding-block:clamp(44px,6vw,82px)}
+.home-intro h1{font-size:clamp(2.2rem,1.52rem + 2.25vw,3.8rem);margin-bottom:0;overflow-wrap:anywhere}
+.home-intro-copy{color:var(--muted)}
+.home-intro-copy .lead{color:var(--ink);font-weight:600}
+.home-intro .actions{margin-top:24px;gap:16px 24px}
+.home-intro .actions .text-link{color:var(--green-dark)}
+.practice-grid{align-items:center}
+.practice-grid h2{font-size:clamp(1.85rem,1.42rem + 1.65vw,3.25rem);margin-bottom:18px;overflow-wrap:anywhere}
+.practice-grid .lead{margin-bottom:0}
+.practice-bridge{margin:0;padding:clamp(16px,2.6vw,28px);background:var(--mint);border:1px solid #c8dfcb;border-radius:9px}
+.practice-bridge img{width:100%;height:auto}
+.practice-bridge figcaption{color:var(--ink-deep);max-width:36ch;margin:4px auto 0;text-align:center;font-weight:600}
+.home-intro:focus-visible,.start-section:focus-visible,main:focus-visible{outline:3px solid #0b8051;outline-offset:-3px}
+#tools{scroll-margin-top:12px}
+#tools:focus-visible{outline:3px solid #0b8051;outline-offset:4px}
+@media(max-width:900px){.home-intro,.practice-grid{grid-template-columns:minmax(0,1fr);gap:24px}.site-header nav{flex-wrap:wrap;overflow:visible;white-space:normal;gap:8px 20px}}
+@media(max-width:600px){.tool-grid{grid-template-columns:minmax(0,1fr)}.tool-card{overflow-wrap:anywhere}}
