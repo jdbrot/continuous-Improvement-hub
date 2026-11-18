@@ -41,3 +41,8 @@ h1,h2{font-weight:700;line-height:1.12;letter-spacing:-.035em}
 @media(max-width:900px){.home-intro,.practice-grid{grid-template-columns:minmax(0,1fr);gap:24px}.site-header nav{flex-wrap:wrap;overflow:visible;white-space:normal;gap:8px 20px}}
 @media(max-width:600px){.tool-grid{grid-template-columns:minmax(0,1fr)}.tool-card{overflow-wrap:anywhere}}
 .footer-main .footer-credit{margin-top:.75rem}
+
+/* Homepage section-definition trial; local preview only until approved. */
+.home-page .intro-band{background:var(--sage);border-block-color:#b9cebc}
+.home-page .practice-bridge{background:#fff;border-color:#b9cebc}
+.home-page .tool-card,.home-page .start-callout,.home-page .overview-strip{border-color:#bdcfbf}
