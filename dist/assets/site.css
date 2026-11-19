@@ -50,3 +50,6 @@ h1,h2{font-weight:700;line-height:1.12;letter-spacing:-.035em}
 /* Carry the same section definition through Additional Resources. */
 .resources-page .resource-band,.resources-page .community-band{background:var(--sage);border-block-color:#b9cebc}
 .resources-page .reading-card,.resources-page .community-card,.resources-page .development-card,.resources-page .resource-jump,.resources-page .resource-jump a,.resources-page .template-list,.resources-page .template-row,.resources-page .related-links{border-color:#bdcfbf}
+
+/* Unpublished masthead-divider test: preserve the white logo background. */
+.site-header{border-bottom:2px solid var(--green)}
