@@ -1,0 +1,290 @@
+{
+  "prepared_date": "2026-12-12",
+  "source_commit": "3b74d18b4da179f86cabaa3b3d1a1f72eebec33a",
+  "sites_version": 15,
+  "scope": "External links extracted from the imported website HTML. Linked contents, access permissions, and availability were not independently verified.",
+  "links": [
+    {
+      "url": "https://www.nciea.org/wp-content/uploads/2026/10/The_Key_to_Education_Improvements_That_Last_FINAL.pdf",
+      "labels": [
+        "Read the paper",
+        "Read the foundational CI paper"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html",
+        "dist/index.html"
+      ]
+    },
+    {
+      "url": "https://www.nciea.org/blog/importance-of-guiding-principles-in-education/",
+      "labels": [
+        "Read about guiding principles"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html"
+      ]
+    },
+    {
+      "url": "https://www.nciea.org/blog/a-10-step-guide-for-incorporating-program-evaluation-in-education-into-the-design-of-educational-interventions/",
+      "labels": [
+        "Read the 10-step evaluation guide"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html"
+      ]
+    },
+    {
+      "url": "https://www.nciea.org/blog/connecting-evaluation-principles-to-improvement-science/",
+      "labels": [
+        "Read about evaluation and improvement science"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/document/d/1Mx21ej7yQqvSGlXnbtl37TLFXAT6Xb_qHWlwPJEgosc/view",
+      "labels": [
+        "View Theory of Action Template",
+        "View the Theory of Action Template"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html",
+        "dist/theory-of-action/index.html"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/document/d/133ZqsGkPntfBY6mOkD9D7OIqnWLSGJiDxdsfCGSV3wg/view",
+      "labels": [
+        "View Logic Model Template",
+        "View the Logic Model Template"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html",
+        "dist/logic-models/index.html"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/document/d/1zvgbwHPe2h5uWwC59GDfVbmsHPBjCkOekohI2iebEKM/view",
+      "labels": [
+        "View Implementation Plan Template",
+        "View the Implementation Plan Template"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html",
+        "dist/implementation-planning/index.html"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/document/d/1f1TXz_qMTzeGh8WIqbRKyRAzGeDrqLNOoMtGDno261E/view",
+      "labels": [
+        "View Evaluation Plan Template",
+        "View the Evaluation Plan Template"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html",
+        "dist/evaluation-planning/index.html"
+      ]
+    },
+    {
+      "url": "https://compcenternetwork.org/resources-information",
+      "labels": [
+        "Explore the collection"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html"
+      ]
+    },
+    {
+      "url": "https://files.eric.ed.gov/fulltext/ED663651.pdf",
+      "labels": [
+        "Key Characteristics and Principles for CI Systems"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html"
+      ]
+    },
+    {
+      "url": "https://files.eric.ed.gov/fulltext/ED663702.pdf",
+      "labels": [
+        "Balanced Assessment Systems and CI"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html"
+      ]
+    },
+    {
+      "url": "https://nirn.fpg.unc.edu/resources/?_keyword_search=continuous%20improvement",
+      "labels": [
+        "Explore NIRN resources"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html"
+      ]
+    },
+    {
+      "url": "https://csti.wested.org/resources/",
+      "labels": [
+        "Explore WestEd resources"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html"
+      ]
+    },
+    {
+      "url": "https://www.carnegiefoundation.org/improvement-science-collection/",
+      "labels": [
+        "Improvement science collection"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html"
+      ]
+    },
+    {
+      "url": "https://www.carnegiefoundation.org/professional-learning-opportunities/",
+      "labels": [
+        "Professional learning"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html"
+      ]
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "labels": [
+        "Creative Commons Attribution 4.0 International License"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html",
+        "dist/evaluation-planning/index.html",
+        "dist/implementation-planning/index.html",
+        "dist/index.html",
+        "dist/logic-models/index.html",
+        "dist/theory-of-action/index.html"
+      ]
+    },
+    {
+      "url": "https://www.nciea.org/",
+      "labels": [
+        "The National Center for the Improvement of Educational Assessment"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html",
+        "dist/evaluation-planning/index.html",
+        "dist/implementation-planning/index.html",
+        "dist/index.html",
+        "dist/logic-models/index.html",
+        "dist/theory-of-action/index.html"
+      ]
+    },
+    {
+      "url": "https://www.nciea.org/contact/",
+      "labels": [
+        "Contact Juan D’Brot and Christopher Brandt"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html",
+        "dist/evaluation-planning/index.html",
+        "dist/implementation-planning/index.html",
+        "dist/index.html",
+        "dist/logic-models/index.html",
+        "dist/theory-of-action/index.html"
+      ]
+    },
+    {
+      "url": "https://sites.google.com/nciea.org/ci-resources/home",
+      "labels": [
+        "Visit the original Google Sites edition"
+      ],
+      "referring_files": [
+        "dist/additional-resources/index.html",
+        "dist/evaluation-planning/index.html",
+        "dist/implementation-planning/index.html",
+        "dist/index.html",
+        "dist/logic-models/index.html",
+        "dist/theory-of-action/index.html"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/document/d/1FlgzZOfzT-DnmBkTFsMh5n_j_EGrDLYaM0YfWbGgT0A/view",
+      "labels": [
+        "Read the Evaluation Field Guide"
+      ],
+      "referring_files": [
+        "dist/evaluation-planning/index.html"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/document/d/1kkipibOTNKvnVtsPnXjj-Su-4MQ_iFbTN8FEDdwLTnc/view",
+      "labels": [
+        "Review the Evaluation Checklist"
+      ],
+      "referring_files": [
+        "dist/evaluation-planning/index.html"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/document/d/1jzh_hWDSNZr_HFT4F0ysgDQ16pvinoOCG1HBACIowzM/view",
+      "labels": [
+        "Read the Implementation Field Guide"
+      ],
+      "referring_files": [
+        "dist/implementation-planning/index.html"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/document/d/1cBHrL7rJcgs-GV9hlAFN5KNHeTA4K7h-vEu2jb91dRw/view",
+      "labels": [
+        "Review the Implementation Checklist"
+      ],
+      "referring_files": [
+        "dist/implementation-planning/index.html"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/document/d/1FoBA2fxum_-JCWPFHYbNlZZ3H_iDXuYC6_AgUCd9igY/view",
+      "labels": [
+        "Read How the Four Tools Work Together"
+      ],
+      "referring_files": [
+        "dist/index.html"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/document/d/1M04RI7MZVQEbJm_KP3_nxVJQ2N5G_1k-LS2bL3oXYhs/view",
+      "labels": [
+        "Read the Logic Model Field Guide"
+      ],
+      "referring_files": [
+        "dist/logic-models/index.html"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/document/d/1R07FmzC2DAom7B7wIh9daU824Q9BaxOFOCoJDrQC2TM/view",
+      "labels": [
+        "Review the Logic Model Checklist"
+      ],
+      "referring_files": [
+        "dist/logic-models/index.html"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/document/d/1uFLJ3C35iwYeI2cvWT0h81Egtu4WUel_cnFGTp_UtGc/view",
+      "labels": [
+        "Read the Theory of Action Field Guide"
+      ],
+      "referring_files": [
+        "dist/theory-of-action/index.html"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/document/d/1Y9qQwp-vWV1rhiwA7C1nVGLkwWDhOEY9z8xnkp7A1dI/view",
+      "labels": [
+        "Review the Theory of Action Checklist"
+      ],
+      "referring_files": [
+        "dist/theory-of-action/index.html"
+      ]
+    }
+  ]
+}
