@@ -4,7 +4,7 @@ Feedback from educators, researchers, and partners can help improve the hub’s 
 
 ## Suggest a change
 
-If GitHub Issues is enabled, open an issue identifying the affected page, the concern, and your suggested improvement. Include a supporting source when proposing a factual or substantive change. If the repository accepts pull requests, you may submit a focused revision with a short explanation. Otherwise, use the contact link in the live site’s footer.
+Open an [issue](https://github.com/jdbrot/continuous-Improvement-hub/issues) identifying the affected page or resource, the concern, and your suggested improvement. For a published download, include its edition and filename. Include a supporting source when proposing a factual or substantive change. You may also submit a focused pull request with a short explanation, or use the contact link in the live site’s footer.
 
 ## Preserve the content’s purpose
 
@@ -17,7 +17,7 @@ Keep these distinctions clear:
 
 Use plain language and “partners.” Identify assumptions and support evaluative claims. Label invented examples as illustrative, identify adaptations, and describe actual implementations and their evidence accurately. A plausible example does not establish effectiveness.
 
-The hub links to documents maintained outside this repository. Identify when a proposal also requires an update to a linked resource; editing an HTML page does not update that document. Preserve the paper’s ability to stand on its own.
+The 13 Google Docs are the working masters for the companion resources. GitHub holds the published editions. Identify when a proposal requires a change to a working document and a new resource edition; editing an HTML page or text snapshot does not update the Google Doc, PDF, or Word copy. Preserve the paper’s ability to stand on its own.
 
 Retain existing attribution, licensing notices, and the disclosure of generative AI assistance. Flag proposed changes to those statements for review.
 
@@ -27,8 +27,14 @@ The current site uses static HTML and CSS in `dist/`. From the repository root, 
 
 Check affected links, navigation, headings, keyboard access, readable contrast, descriptive link text, and layout on narrow screens. Describe what you checked and any limitations in your proposal.
 
+For resource editions, compare the exported wording, tables, links, and figures with the approved working documents. Open the PDFs and editable Word files to check that content and license notices are readable and complete. Check text snapshots against the sources, including document-link labels and lists within tables. Record publication-only corrections in the edition manifest and [change log](CHANGELOG.md).
+
+## Prepare a resource edition
+
+Use a new versioned directory for a new published edition and keep earlier editions available. Place public PDFs and editable Word files under `dist/resources/vX.Y.Z/`, with the manifest and text snapshots under `resources/vX.Y.Z/`. Update the public resource index and affected tool-page links to the approved edition. The [resource guide](resources/README.md) describes the export and publication steps.
+
 ## Review and publication
 
-Substantive changes require project-owner review. Merging changes to `dist/` or `.github/workflows/pages.yml` into `main` starts the publishing workflow for the [primary public hub on GitHub Pages](https://jdbrot.github.io/continuous-Improvement-hub/). Documentation-only changes do not trigger publication. Check the workflow’s result before treating the live site as updated.
+Substantive changes require project-owner review. Merging approved changes to `dist/` or `.github/workflows/pages.yml` into `main` starts the publishing workflow for the [primary public hub on GitHub Pages](https://jdbrot.github.io/continuous-Improvement-hub/). Changes only to documentation, manifests, or text snapshots outside `dist/` do not trigger publication. Confirm that the workflow succeeded and the live pages and downloads open before treating an edition as published.
 
-The source also remains compatible with ChatGPT Sites. Edits made there do not automatically synchronize with GitHub or the primary public hub. See [Publication and source history](README.md#publication-and-source-history) for details.
+Google Docs and ChatGPT Sites do not automatically synchronize with GitHub or the primary public hub. The website source remains compatible with the existing ChatGPT Sites edition, which has a separate publishing process. See [Publication and source history](README.md#publication-and-source-history) for details.
