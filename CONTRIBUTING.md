@@ -29,4 +29,6 @@ Check affected links, navigation, headings, keyboard access, readable contrast, 
 
 ## Review and publication
 
-Substantive changes require project-owner review. Repository changes and publication are separate steps: a merged pull request does not itself confirm an update to the live hub. Publication follows the project’s documented Sites workflow.
+Substantive changes require project-owner review. Merging changes to `dist/` or `.github/workflows/pages.yml` into `main` starts the publishing workflow for the [primary public hub on GitHub Pages](https://jdbrot.github.io/continuous-Improvement-hub/). Documentation-only changes do not trigger publication. Check the workflow’s result before treating the live site as updated.
+
+The source also remains compatible with ChatGPT Sites. Edits made there do not automatically synchronize with GitHub or the primary public hub. See [Publication and source history](README.md#publication-and-source-history) for details.

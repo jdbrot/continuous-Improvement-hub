@@ -6,9 +6,10 @@ The hub helps educators, system leaders, and partners connect four complementary
 
 ## Explore the hub
 
-- [Published resource hub](https://ci-resources.jmdbrot.chatgpt.site)
+- [Published resource hub on GitHub Pages](https://jdbrot.github.io/continuous-Improvement-hub/)
 - [GitHub source repository](https://github.com/jdbrot/continuous-Improvement-hub)
 - [Foundational continuous improvement paper](https://www.nciea.org/wp-content/uploads/2026/10/The_Key_to_Education_Improvements_That_Last_FINAL.pdf)
+- [ChatGPT Sites edition](https://ci-resources.jmdbrot.chatgpt.site)
 - [Original Google Sites edition](https://sites.google.com/nciea.org/ci-resources/home)
 - [Sources and resource inventory](SOURCES.md)
 - [How to suggest or contribute changes](CONTRIBUTING.md)
@@ -32,6 +33,7 @@ The guides, templates, checklists, and companion overview are maintained in 13 l
 | `dist/assets/` | Shared styles and included images |
 | `preview.mjs` | Local preview server |
 | `docs/resource-links.json` | External links recorded in the imported website source |
+| `.github/workflows/pages.yml` | Prepares and publishes the website to GitHub Pages |
 
 The website is plain HTML and CSS. The files in `dist/` are the editable website source; no framework build or package installation is required.
 
@@ -49,9 +51,9 @@ Open <http://127.0.0.1:4173/>. Stop the server with Ctrl+C. Check affected pages
 
 The initial source baseline is commit `3b74d18b4da179f86cabaa3b3d1a1f72eebec33a`, corresponding to the successful publication of ChatGPT Sites version 15 on November 19, 2026. The retrieved history contains 15 source commits dating from November 2 to November 19, 2026. Their original commit messages have been retained.
 
-The live hub is hosted through ChatGPT Sites. GitHub Pages hosting and automatic synchronization have not been configured as part of this import. Saving or merging repository changes does not itself update the live hub. A maintainer must explicitly publish the selected source through the configured hosting workflow and record which revision is live.
+The primary public hub is hosted on [GitHub Pages](https://jdbrot.github.io/continuous-Improvement-hub/), using source from `main`. The [publishing workflow](.github/workflows/pages.yml) runs automatically when a push or merged pull request changes files in `dist/` or the workflow file itself. Documentation-only changes, including changes to this README, `SOURCES.md`, `CONTRIBUTING.md`, or `docs/`, do not trigger publication. Maintainers can also run the workflow manually for `main` from the repository’s Actions tab. Check the workflow’s result to confirm that an update has been published.
 
-The pages currently use root-relative links. Hosting this source beneath a repository-name path would require checking and adapting those paths before enabling GitHub Pages.
+The workflow copies `dist/`, adjusts internal links for the GitHub Pages address, and publishes only that prepared copy. The editable source remains compatible with the existing ChatGPT Sites edition, which has a separate publishing process. Changes made in ChatGPT Sites do not automatically synchronize with this repository or the GitHub Pages hub.
 
 ## Attribution and reuse
 
