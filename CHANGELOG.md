@@ -20,7 +20,8 @@ These structural and visual checks do not establish full accessibility conforman
 
 - Added an [About this site](https://jdbrot.github.io/continuous-Improvement-hub/about/) page, an explicit ChatGPT Astra 6.3 design/development disclosure, GitHub hosting information, and links to the supporting records.
 - Added canonical GitHub Pages addresses and identified PDF format on five older external-document links.
-- Added current-site notices and the expanded AI disclosure to all six pages of the earlier ChatGPT Sites edition, published as Sites version 16. The original Google Sites notice remains prepared pending editor sign-in; see the [migration record](docs/MIGRATION.md).
+- Added current-site notices and the expanded AI disclosure to all six pages of the earlier ChatGPT Sites edition, published as Sites version 16.
+- Published the current-hub banner and AI/GitHub footer disclosure on the original Google Site and verified them across all seven published pages; see the [migration record](docs/MIGRATION.md).
 - Documented patch, minor, and major resource-edition rules. Created and verified the `resources-v1.0.1` tag and GitHub Release. Completed and verified the historical `resources-v1.0.0` tag and Release through the signed-in repository owner's session after GitHub refused the automated creation request. Both tags identify their original publication commits, and edition 1.0.1 remains the latest Release.
 - Pinned edition 1.0.1 in the release registry to its verified publication commit, closing the temporary `current` bootstrap.
 - Added validation for internal links, local assets and anchors, basic HTML accessibility structure, edition manifests and fingerprints, and preservation of older editions. Publication now runs these checks before deployment; pull requests validate without deploying.

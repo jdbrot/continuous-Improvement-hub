@@ -74,7 +74,7 @@ The primary public hub is hosted on [GitHub Pages](https://jdbrot.github.io/cont
 
 The checks verify internal links, local assets and anchors, basic HTML accessibility structure, manifest counts and file fingerprints, and preservation of earlier editions. After successful deployment, a separate job records missing approved Releases using job-scoped write access; it verifies existing edition tags and never moves them. Check the workflow result, the live pages and downloads, and the Release record before treating publication as complete. Automated checks do not replace the manual accessibility review described in [Accessibility](docs/ACCESSIBILITY.md).
 
-The workflow copies `dist/`, adjusts internal links for the GitHub Pages address, and publishes only that prepared copy. The earlier ChatGPT Sites edition has a separate publishing process and now displays a notice directing readers to the maintained GitHub hub. Google Docs, Google Sites, and ChatGPT Sites do not automatically synchronize with this repository or the GitHub Pages hub. The [migration record](docs/MIGRATION.md) identifies the current destination and the state of the earlier sites.
+The workflow copies `dist/`, adjusts internal links for the GitHub Pages address, and publishes only that prepared copy. The earlier ChatGPT Sites and Google Sites editions have separate publishing processes and display notices directing readers to the maintained GitHub hub. Google Docs, Google Sites, and ChatGPT Sites do not automatically synchronize with this repository or the GitHub Pages hub. The [migration record](docs/MIGRATION.md) identifies the current destination and the state of the earlier sites.
 
 ## Attribution and reuse
 
