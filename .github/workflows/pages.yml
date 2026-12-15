@@ -5,7 +5,12 @@ on:
     branches: [main]
     paths:
       - 'dist/**'
+      - 'resources/v*/**'
+      - 'resources/releases.json'
+      - 'resources/release-notes/**'
+      - 'scripts/**'
       - '.github/workflows/pages.yml'
+      - '.github/workflows/validate.yml'
   workflow_dispatch:
 
 permissions:
@@ -23,33 +28,27 @@ jobs:
       - name: Check out the hub
         uses: actions/checkout@v7
         with:
+          fetch-depth: 0
           persist-credentials: false
+
+      - name: Check the validation fixtures
+        run: python3 -B -m unittest discover -s scripts -p 'test_validate_hub.py'
+
+      - name: Check the approved release records
+        run: python3 scripts/record_releases.py --dry-run
+
+      - name: Validate editions and prepare the website
+        env:
+          CHANGE_BASE: ${{ github.event.before }}
+        run: |
+          base_ref="$CHANGE_BASE"
+          if [ -z "$base_ref" ] || [[ "$base_ref" =~ ^0+$ ]]; then
+            base_ref="$(git rev-parse HEAD^)"
+          fi
+          python3 scripts/validate_hub.py --base-ref "$base_ref" --prepare-site _site
 
       - name: Read the Pages configuration
         uses: actions/configure-pages@v5
-
-      - name: Prepare the website and its assets
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import re
-          import shutil
-
-          # Work on a copy so the same source still works on ChatGPT Sites.
-          site = Path("_site")
-          shutil.copytree("dist", site)
-          if not (site / "index.html").is_file():
-              raise SystemExit("The hub homepage is missing from dist/.")
-
-          # Keep internal links inside the project when it has a URL prefix.
-          local = re.compile(r"""(\s(?:href|src)\s*=\s*["'])/(?!/)""", re.I)
-          for page in site.rglob("*.html"):
-              depth = len(page.parent.relative_to(site).parts)
-              prefix = "../" * depth or "./"
-              html = page.read_text(encoding="utf-8")
-              html = local.sub(lambda match: match[1] + prefix, html)
-              page.write_text(html, encoding="utf-8")
-          PY
 
       - name: Upload only the website
         uses: actions/upload-pages-artifact@v4
@@ -69,3 +68,23 @@ jobs:
       - name: Publish to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  releases:
+    needs: [build, deploy]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the published commit
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Record approved resource releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PUBLISHED_COMMIT: ${{ github.sha }}
+        run: python3 scripts/record_releases.py --commit "$PUBLISHED_COMMIT"

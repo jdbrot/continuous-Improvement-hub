@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "repository": "jdbrot/continuous-Improvement-hub",
+  "current_edition": "1.0.1",
+  "editions": [
+    {
+      "edition": "1.0.0",
+      "publication_commit": "dc0f94d2b96756f445a57fd579006e1032183fbe",
+      "notes": "resources/release-notes/v1.0.0.md"
+    },
+    {
+      "edition": "1.0.1",
+      "publication_commit": "current",
+      "notes": "resources/release-notes/v1.0.1.md"
+    }
+  ]
+}

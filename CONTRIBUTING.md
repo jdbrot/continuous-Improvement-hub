@@ -23,18 +23,24 @@ Retain existing attribution, licensing notices, and the disclosure of generative
 
 ## Check your revision
 
-The current site uses static HTML and CSS in `dist/`. From the repository root, run `node preview.mjs` and open <http://127.0.0.1:4173/>. No dependency installation or build is required for the current source.
+The current site uses static HTML and CSS in `dist/`. From the repository root, run `node preview.mjs` and open <http://127.0.0.1:4173/>. No dependency installation is required. Before submitting uncommitted changes, run:
 
-Check affected links, navigation, headings, keyboard access, readable contrast, descriptive link text, and layout on narrow screens. Describe what you checked and any limitations in your proposal.
+```sh
+python3 scripts/validate_hub.py --base-ref HEAD
+```
 
-For resource editions, compare the exported wording, tables, links, and figures with the approved working documents. Open the PDFs and editable Word files to check that content and license notices are readable and complete. Check text snapshots against the sources, including document-link labels and lists within tables. Record publication-only corrections in the edition manifest and [change log](CHANGELOG.md).
+For already committed branch changes, replace `HEAD` with the commit before the proposed work. The validator checks resource manifests and frozen editions, internal links and assets, basic accessibility structure, and a prepared copy at the GitHub Pages project address. It does not change the source. See [Versions and publication](docs/VERSIONING.md) for the checks and their limits.
+
+Manual review remains necessary before approval: check affected links, navigation, heading order, keyboard access and visible focus, skip-link behavior, readable contrast, useful alternative text, zoom, and layout on narrow screens. Check changed pages with assistive technology where possible. Describe what you checked and any limitations in your proposal; an automated pass is not an accessibility conformance finding.
+
+For resource editions, compare wording, tables, links, and figures with the approved sources. Open the PDFs and editable Word files to check that content and license notices are readable and complete. Review PDF reading order and table structure, and Word headings, table headers, and editable areas. Check text snapshots against the sources, including document-link labels and lists within tables. Record publication-only corrections and accessibility-review limits in the edition manifest and [change log](CHANGELOG.md).
 
 ## Prepare a resource edition
 
-Use a new versioned directory for a new published edition and keep earlier editions available. Place public PDFs and editable Word files under `dist/resources/vX.Y.Z/`, with the manifest and text snapshots under `resources/vX.Y.Z/`. Update the public resource index and affected tool-page links to the approved edition. The [resource guide](resources/README.md) describes the export and publication steps.
+Use the [version-number rules](docs/VERSIONING.md#choose-an-edition-number): patches correct publication details without changing meaning, minor versions add compatible guidance, and major versions change the tools or required workflow substantially. Create a complete new edition under `dist/resources/vX.Y.Z/`, with its manifest and text snapshots under `resources/vX.Y.Z/`. Never overwrite, delete, rename, or add files inside an existing edition. Update the public resource index and affected tool-page links to the approved edition. The [resource guide](resources/README.md) describes the preparation steps and links to earlier editions.
 
 ## Review and publication
 
-Substantive changes require project-owner review. Merging approved changes to `dist/` or `.github/workflows/pages.yml` into `main` starts the publishing workflow for the [primary public hub on GitHub Pages](https://jdbrot.github.io/continuous-Improvement-hub/). Changes only to documentation, manifests, or text snapshots outside `dist/` do not trigger publication. Confirm that the workflow succeeded and the live pages and downloads open before treating an edition as published.
+Substantive changes require project-owner review. Pull requests run validation without publishing. Approved changes to `dist/`, versioned resource records, scripts, or the publishing/validation workflows on `main` run the checks before publishing the [primary public hub on GitHub Pages](https://jdbrot.github.io/continuous-Improvement-hub/). Only the prepared `dist/` copy is served on the website; manifests and text snapshots remain on GitHub. General documentation changes do not by themselves publish the site. Confirm that the workflow succeeded, the live pages and downloads open, and the edition has its publication tag and release notes before announcing it.
 
 Google Docs and ChatGPT Sites do not automatically synchronize with GitHub or the primary public hub. The website source remains compatible with the existing ChatGPT Sites edition, which has a separate publishing process. See [Publication and source history](README.md#publication-and-source-history) for details.

@@ -1,0 +1,47 @@
+name: Validate the continuous improvement hub
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'dist/**'
+      - 'resources/v*/**'
+      - 'resources/releases.json'
+      - 'resources/release-notes/**'
+      - 'scripts/**'
+      - '.github/workflows/pages.yml'
+      - '.github/workflows/validate.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hub-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the proposed hub
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check the validation fixtures
+        run: python3 -B -m unittest discover -s scripts -p 'test_validate_hub.py'
+
+      - name: Check the approved release records without publishing
+        run: python3 scripts/record_releases.py --dry-run
+
+      - name: Validate without publishing
+        env:
+          CHANGE_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          base_ref="$CHANGE_BASE"
+          if [ -z "$base_ref" ]; then
+            base_ref="$(git rev-parse HEAD^)"
+          fi
+          python3 scripts/validate_hub.py --base-ref "$base_ref"

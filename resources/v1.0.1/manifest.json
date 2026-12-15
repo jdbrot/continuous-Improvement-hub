@@ -1,0 +1,1468 @@
+{
+  "schema_version": 1,
+  "edition": "1.0.1",
+  "published_on": "2026-12-15",
+  "publisher": "National Center for the Improvement of Educational Assessment",
+  "public_resource_index": "https://jdbrot.github.io/continuous-Improvement-hub/resources/",
+  "source_workflow": "Google Docs remain working masters. Edition 1.0.1 is derived from the published 1.0.0 files; the original source modified/retrieved dates and Google export hashes below are retained. No new Google export, source-document edit, automatic synchronization, or Google Docs revision-history import was performed.",
+  "content_statement": "Resource body wording, existing styles, images, and alternative text are preserved. Edition 1.0.1 marks the first row of 18 reviewed Word data tables as a header, adds 8 descriptive Word core titles, updates 4 checklist template links in PDF, Word, and Markdown, and updates the 9 text-snapshot edition references. Twelve single-column entry tables are unchanged. These structural corrections do not establish accessibility conformance.",
+  "counts": {
+    "resources": 13,
+    "pdf": 13,
+    "docx": 8,
+    "markdown": 9
+  },
+  "resources": [
+    {
+      "id": "four-tools-overview",
+      "title": "How the Four Tools Work Together",
+      "kind": "overview",
+      "tool": "overview",
+      "source": {
+        "provider": "Google Docs",
+        "url": "https://docs.google.com/document/d/1FoBA2fxum_-JCWPFHYbNlZZ3H_iDXuYC6_AgUCd9igY",
+        "document_title": "01_How Four Continuous Improvement Tools Work Together",
+        "modified_at": "2026-11-11T21:35:59.073Z",
+        "retrieved_on": "2026-12-14"
+      },
+      "files": [
+        {
+          "format": "pdf",
+          "repository_path": "dist/resources/v1.0.1/four-tools-overview.pdf",
+          "bytes": 96163,
+          "sha256": "c2c5147c841020a3e82cc4b85c6c0b9c08835e5093f820b7cd313137ef9d3499",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/four-tools-overview.pdf",
+          "pages": 3,
+          "source_export_sha256": "5982461532385aa715a810a762dedfc6b8c544a6d0469e7753bc4a9e569606b2",
+          "body_text_unchanged": true,
+          "hyperlink_adjustments": [
+            {
+              "page": 3,
+              "from": "https://ci-resource-hub-prototype-jdb.jmdbrot.chatgpt.site/#tools",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/#tools"
+            }
+          ],
+          "layout_adjustment": null,
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/four-tools-overview.pdf",
+            "sha256": "c2c5147c841020a3e82cc4b85c6c0b9c08835e5093f820b7cd313137ef9d3499"
+          },
+          "byte_identical_to_previous_edition": true,
+          "edition_hyperlink_adjustments": [],
+          "verification": {
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true
+          }
+        },
+        {
+          "format": "markdown",
+          "repository_path": "resources/v1.0.1/text/four-tools-overview.md",
+          "bytes": 4362,
+          "sha256": "bdd054ab5c836454a5f7765f31f193b698e58435034b9f3829b285105aeed0d2",
+          "repository_url": "https://github.com/jdbrot/continuous-Improvement-hub/blob/main/resources/v1.0.1/text/four-tools-overview.md",
+          "source_export_sha256": "3680ff1a71f77c39301f231c070884e5d1ed3e4d8ce3c6fd5484b35c6a7e6256",
+          "publication_adjustments": [
+            "Added edition, source, attribution and formatted-PDF references; resource wording preserved.",
+            "Updated the companion-site hyperlink to the matching GitHub Pages hub location.",
+            "Updated the edition/date and formatted-PDF references to v1.0.1; retained the source last-modified date and resource wording."
+          ],
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "resources/v1.0.0/text/four-tools-overview.md",
+            "sha256": "52cde54492103596a280e62fc63996903bdce572ae1d920d416ec0aca8b6ba82"
+          }
+        }
+      ]
+    },
+    {
+      "id": "theory-of-action-field-guide",
+      "title": "Theory of Action Field Guide",
+      "kind": "field-guide",
+      "tool": "theory-of-action",
+      "source": {
+        "provider": "Google Docs",
+        "url": "https://docs.google.com/document/d/1uFLJ3C35iwYeI2cvWT0h81Egtu4WUel_cnFGTp_UtGc",
+        "document_title": "02_Theory of Action Field Guide",
+        "modified_at": "2026-11-11T19:25:49.901Z",
+        "retrieved_on": "2026-12-14"
+      },
+      "files": [
+        {
+          "format": "pdf",
+          "repository_path": "dist/resources/v1.0.1/theory-of-action-field-guide.pdf",
+          "bytes": 114700,
+          "sha256": "25332b03b6bbb3cf87a65f01cb61675d61e9b03c3d426fa0a32ad4cd79fee301",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/theory-of-action-field-guide.pdf",
+          "pages": 4,
+          "source_export_sha256": "8a3537fa7841226720b6fce626e4ebba2aeb1841607ce01dbc602b3a4a49c91f",
+          "body_text_unchanged": true,
+          "hyperlink_adjustments": [
+            {
+              "page": 4,
+              "from": "https://ci-resource-hub-prototype-jdb.jmdbrot.chatgpt.site/theory-of-action/",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/theory-of-action/"
+            }
+          ],
+          "layout_adjustment": {
+            "page": 2,
+            "element": "Creative Commons license graphic",
+            "old_top_pt": 727.95374,
+            "new_top_pt": 744.0,
+            "height_pt": 30,
+            "reason": "Clear text/table overlap or page-edge clipping"
+          },
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/theory-of-action-field-guide.pdf",
+            "sha256": "25332b03b6bbb3cf87a65f01cb61675d61e9b03c3d426fa0a32ad4cd79fee301"
+          },
+          "byte_identical_to_previous_edition": true,
+          "edition_hyperlink_adjustments": [],
+          "verification": {
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true
+          }
+        },
+        {
+          "format": "markdown",
+          "repository_path": "resources/v1.0.1/text/theory-of-action-field-guide.md",
+          "bytes": 7744,
+          "sha256": "e7f4a43ed3acf8a6bd494e1dd1fcaf94a5314992a1d474e9eb12df3049306467",
+          "repository_url": "https://github.com/jdbrot/continuous-Improvement-hub/blob/main/resources/v1.0.1/text/theory-of-action-field-guide.md",
+          "source_export_sha256": "5ebc654a64e648c2c78b1eb0f2ed955f783ed12294d89539b09d7e0ea7d1e2ca",
+          "publication_adjustments": [
+            "Added edition, source, attribution and formatted-PDF references; resource wording preserved.",
+            "Updated the companion-site hyperlink to the matching GitHub Pages hub location.",
+            "Updated the edition/date and formatted-PDF references to v1.0.1; retained the source last-modified date and resource wording."
+          ],
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "resources/v1.0.0/text/theory-of-action-field-guide.md",
+            "sha256": "fcebabfbf9472e1300a13fce3097e07aadf389c5a553c64cc78a8024d210e81c"
+          }
+        }
+      ]
+    },
+    {
+      "id": "theory-of-action-template",
+      "title": "Theory of Action Template",
+      "kind": "template",
+      "tool": "theory-of-action",
+      "source": {
+        "provider": "Google Docs",
+        "url": "https://docs.google.com/document/d/1Mx21ej7yQqvSGlXnbtl37TLFXAT6Xb_qHWlwPJEgosc",
+        "document_title": "02A_Theory of Action Template",
+        "modified_at": "2026-11-11T20:49:12.259Z",
+        "retrieved_on": "2026-12-14"
+      },
+      "files": [
+        {
+          "format": "pdf",
+          "repository_path": "dist/resources/v1.0.1/theory-of-action-template.pdf",
+          "bytes": 181630,
+          "sha256": "e5b0dab5107e49698ead31e726ae7fed82b779f1c5e02408618804fcf41d5725",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/theory-of-action-template.pdf",
+          "pages": 4,
+          "source_export_sha256": "e5b0dab5107e49698ead31e726ae7fed82b779f1c5e02408618804fcf41d5725",
+          "body_text_unchanged": true,
+          "hyperlink_adjustments": [],
+          "layout_adjustment": null,
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/theory-of-action-template.pdf",
+            "sha256": "e5b0dab5107e49698ead31e726ae7fed82b779f1c5e02408618804fcf41d5725"
+          },
+          "byte_identical_to_previous_edition": true,
+          "edition_hyperlink_adjustments": [],
+          "verification": {
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true
+          }
+        },
+        {
+          "format": "docx",
+          "repository_path": "dist/resources/v1.0.1/theory-of-action-template.docx",
+          "bytes": 388803,
+          "sha256": "bf83ca6ef4030fede57c9dba2018bb5f417be2e36dc3f08600f2b54e4f09382a",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/theory-of-action-template.docx",
+          "source_export_sha256": "6bec04e4ae91418ac1fe40c2941f15ec1ab50bb442bb639156135597f8384b0b",
+          "hyperlink_adjustments": [],
+          "preserved_content": "All original package parts remain byte-identical except the reviewed Word table-header flags, the core-properties package registration, and (for checklists) the template hyperlink relationship. The new core-properties part contains only a descriptive title. All body text, existing styles, images, image alternative text, and single-column entry tables are preserved.",
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/theory-of-action-template.docx",
+            "sha256": "6bec04e4ae91418ac1fe40c2941f15ec1ab50bb442bb639156135597f8384b0b"
+          },
+          "edition_hyperlink_adjustments": [],
+          "structural_adjustments": {
+            "data_table_header_rows": [
+              {
+                "table": 4,
+                "columns": 3,
+                "header_labels": [
+                  "Purpose",
+                  "Intended Users",
+                  "Intended Uses"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              },
+              {
+                "table": 5,
+                "columns": 3,
+                "header_labels": [
+                  "Short-Term Outcomes",
+                  "Medium-Term Outcomes",
+                  "Long-Term Outcomes"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              },
+              {
+                "table": 7,
+                "columns": 4,
+                "header_labels": [
+                  "Action ",
+                  "Conditions or Supports Needed",
+                  "Relationship (Hypothesized Mechanisms) to Outcomes",
+                  "Additional Notes"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              }
+            ],
+            "core_title_added": "Theory of Action Template",
+            "single_column_entry_tables_unchanged": [
+              1,
+              2,
+              3,
+              6,
+              8
+            ],
+            "changed_package_parts": [
+              "word/document.xml",
+              "_rels/.rels",
+              "[Content_Types].xml"
+            ],
+            "added_package_parts": [
+              "docProps/core.xml"
+            ]
+          },
+          "verification": {
+            "rendered_pages": 4,
+            "renderer": "LibreOffice via documents/render_docx.py",
+            "every_rendered_page_visually_inspected": true,
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true,
+            "document_xml_unchanged_except_header_flags": true,
+            "existing_styles_images_and_alternative_text_preserved": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "theory-of-action-checklist",
+      "title": "Theory of Action Checklist",
+      "kind": "checklist",
+      "tool": "theory-of-action",
+      "source": {
+        "provider": "Google Docs",
+        "url": "https://docs.google.com/document/d/1Y9qQwp-vWV1rhiwA7C1nVGLkwWDhOEY9z8xnkp7A1dI",
+        "document_title": "02B_Theory of Action Development Checklist",
+        "modified_at": "2026-11-11T17:57:04.755Z",
+        "retrieved_on": "2026-12-14"
+      },
+      "files": [
+        {
+          "format": "pdf",
+          "repository_path": "dist/resources/v1.0.1/theory-of-action-checklist.pdf",
+          "bytes": 78643,
+          "sha256": "c7b67f349f307047be85474a92e63a2906b5c54e77f932e97ea7be7fedc738f7",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/theory-of-action-checklist.pdf",
+          "pages": 1,
+          "source_export_sha256": "e88a9699623b710033472e398e83b35a28351d1f9368cd976a3aba48959d2041",
+          "body_text_unchanged": true,
+          "hyperlink_adjustments": [
+            {
+              "page": 1,
+              "from": "https://docs.google.com/document/d/1Mx21ej7yQqvSGlXnbtl37TLFXAT6Xb_qHWlwPJEgosc/edit",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/theory-of-action-template.docx",
+              "purpose": "Link to the template in the same published edition"
+            },
+            {
+              "page": 1,
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/theory-of-action-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/theory-of-action-template.docx",
+              "purpose": "Link to the template in the same published edition"
+            }
+          ],
+          "layout_adjustment": null,
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/theory-of-action-checklist.pdf",
+            "sha256": "15e8097f80ecaaaad13a93355382623cde9f34633b94ddf4fab801cb64f112f9"
+          },
+          "byte_identical_to_previous_edition": false,
+          "edition_hyperlink_adjustments": [
+            {
+              "page": 1,
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/theory-of-action-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/theory-of-action-template.docx",
+              "purpose": "Link to the template in the same published edition"
+            }
+          ],
+          "verification": {
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true
+          }
+        },
+        {
+          "format": "docx",
+          "repository_path": "dist/resources/v1.0.1/theory-of-action-checklist.docx",
+          "bytes": 384645,
+          "sha256": "b3b4f1fbc8ca4a00d034d7f3b9ea4c77f4693b06d4d13fdc3f713ee3c33b3bc6",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/theory-of-action-checklist.docx",
+          "source_export_sha256": "84fd389deb21a3d5230d3064e81675119a35f074d9033a5a5a7fd752500e5c37",
+          "hyperlink_adjustments": [
+            {
+              "from": "https://docs.google.com/document/d/1Mx21ej7yQqvSGlXnbtl37TLFXAT6Xb_qHWlwPJEgosc/edit",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/theory-of-action-template.docx",
+              "part": "word/_rels/document.xml.rels"
+            },
+            {
+              "part": "word/_rels/document.xml.rels",
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/theory-of-action-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/theory-of-action-template.docx"
+            }
+          ],
+          "preserved_content": "All original package parts remain byte-identical except the reviewed Word table-header flags, the core-properties package registration, and (for checklists) the template hyperlink relationship. The new core-properties part contains only a descriptive title. All body text, existing styles, images, image alternative text, and single-column entry tables are preserved.",
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/theory-of-action-checklist.docx",
+            "sha256": "28fb6dcf13ba4213e88976183c421b9595c36f54a526f8f2747756619d7f421e"
+          },
+          "edition_hyperlink_adjustments": [
+            {
+              "part": "word/_rels/document.xml.rels",
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/theory-of-action-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/theory-of-action-template.docx"
+            }
+          ],
+          "structural_adjustments": {
+            "data_table_header_rows": [
+              {
+                "table": 1,
+                "columns": 2,
+                "header_labels": [
+                  "TOA Component",
+                  "Check"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              }
+            ],
+            "core_title_added": "Theory of Action Development Checklist",
+            "single_column_entry_tables_unchanged": [],
+            "changed_package_parts": [
+              "word/document.xml",
+              "word/_rels/document.xml.rels",
+              "_rels/.rels",
+              "[Content_Types].xml"
+            ],
+            "added_package_parts": [
+              "docProps/core.xml"
+            ]
+          },
+          "verification": {
+            "rendered_pages": 1,
+            "renderer": "LibreOffice via documents/render_docx.py",
+            "every_rendered_page_visually_inspected": true,
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true,
+            "document_xml_unchanged_except_header_flags": true,
+            "existing_styles_images_and_alternative_text_preserved": true
+          }
+        },
+        {
+          "format": "markdown",
+          "repository_path": "resources/v1.0.1/text/theory-of-action-checklist.md",
+          "bytes": 1826,
+          "sha256": "a8ff1980f9c344a1c9241053d74fe71ab50b5882842224f909e56e37ff6445c1",
+          "repository_url": "https://github.com/jdbrot/continuous-Improvement-hub/blob/main/resources/v1.0.1/text/theory-of-action-checklist.md",
+          "source_export_sha256": "7642d298ede443e217580527d9201a53118f37051e2679587e91dc86754e8a52",
+          "publication_adjustments": [
+            "Added edition, source, attribution and formatted-PDF references; resource wording preserved.",
+            "Updated the template hyperlink to the editable Word file in this published edition.",
+            "Updated the edition/date and formatted-PDF references to v1.0.1; retained the source last-modified date and resource wording.",
+            "Updated the existing published-template hyperlink from v1.0.0 to v1.0.1."
+          ],
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "resources/v1.0.0/text/theory-of-action-checklist.md",
+            "sha256": "a9cfd18e29ab1c37e53fd5bd743ba46b598de2d26abf5f23705a98b2e3fe57db"
+          }
+        }
+      ]
+    },
+    {
+      "id": "logic-models-field-guide",
+      "title": "Logic Models Field Guide",
+      "kind": "field-guide",
+      "tool": "logic-models",
+      "source": {
+        "provider": "Google Docs",
+        "url": "https://docs.google.com/document/d/1M04RI7MZVQEbJm_KP3_nxVJQ2N5G_1k-LS2bL3oXYhs",
+        "document_title": "03_Logic Model Field Guide",
+        "modified_at": "2026-11-11T17:56:06.336Z",
+        "retrieved_on": "2026-12-14"
+      },
+      "files": [
+        {
+          "format": "pdf",
+          "repository_path": "dist/resources/v1.0.1/logic-models-field-guide.pdf",
+          "bytes": 111552,
+          "sha256": "e0014aa647782811f47300ffd32f5e2d898046f7210cc9ca1cfcb5c239bd3aaa",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/logic-models-field-guide.pdf",
+          "pages": 3,
+          "source_export_sha256": "81b7cb35374990c1c8f605ddc92945a10dea45cef436173617bbd7636a7e6a4c",
+          "body_text_unchanged": true,
+          "hyperlink_adjustments": [
+            {
+              "page": 3,
+              "from": "https://ci-resource-hub-prototype-jdb.jmdbrot.chatgpt.site/logic-models/",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/logic-models/"
+            }
+          ],
+          "layout_adjustment": null,
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/logic-models-field-guide.pdf",
+            "sha256": "e0014aa647782811f47300ffd32f5e2d898046f7210cc9ca1cfcb5c239bd3aaa"
+          },
+          "byte_identical_to_previous_edition": true,
+          "edition_hyperlink_adjustments": [],
+          "verification": {
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true
+          }
+        },
+        {
+          "format": "markdown",
+          "repository_path": "resources/v1.0.1/text/logic-models-field-guide.md",
+          "bytes": 5466,
+          "sha256": "68f521843082ad7e9b0a52c0d7422b10f47488ba1c8a73f107065bf57b15a58e",
+          "repository_url": "https://github.com/jdbrot/continuous-Improvement-hub/blob/main/resources/v1.0.1/text/logic-models-field-guide.md",
+          "source_export_sha256": "2dfb5f031b1aec2234813e0025f1598f3efd2cae87fe5e5bb2dcca7d6c72a16d",
+          "publication_adjustments": [
+            "Added edition, source, attribution and formatted-PDF references; resource wording preserved.",
+            "Updated the companion-site hyperlink to the matching GitHub Pages hub location.",
+            "Restored line breaks between three outcome examples in a table cell; wording unchanged.",
+            "Updated the edition/date and formatted-PDF references to v1.0.1; retained the source last-modified date and resource wording."
+          ],
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "resources/v1.0.0/text/logic-models-field-guide.md",
+            "sha256": "9973d22c9f821d4e90d7d500f09e87f8deae89e242b48d41e4c3fc90d0952699"
+          }
+        }
+      ]
+    },
+    {
+      "id": "logic-models-template",
+      "title": "Logic Models Template",
+      "kind": "template",
+      "tool": "logic-models",
+      "source": {
+        "provider": "Google Docs",
+        "url": "https://docs.google.com/document/d/133ZqsGkPntfBY6mOkD9D7OIqnWLSGJiDxdsfCGSV3wg",
+        "document_title": "03A_Logic Model Template",
+        "modified_at": "2026-11-11T17:56:40.653Z",
+        "retrieved_on": "2026-12-14"
+      },
+      "files": [
+        {
+          "format": "pdf",
+          "repository_path": "dist/resources/v1.0.1/logic-models-template.pdf",
+          "bytes": 92589,
+          "sha256": "991e3304a29b464b7889de6671b263b8d35196aadb04a4daea242cbd85e53c91",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/logic-models-template.pdf",
+          "pages": 2,
+          "source_export_sha256": "991e3304a29b464b7889de6671b263b8d35196aadb04a4daea242cbd85e53c91",
+          "body_text_unchanged": true,
+          "hyperlink_adjustments": [],
+          "layout_adjustment": null,
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/logic-models-template.pdf",
+            "sha256": "991e3304a29b464b7889de6671b263b8d35196aadb04a4daea242cbd85e53c91"
+          },
+          "byte_identical_to_previous_edition": true,
+          "edition_hyperlink_adjustments": [],
+          "verification": {
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true
+          }
+        },
+        {
+          "format": "docx",
+          "repository_path": "dist/resources/v1.0.1/logic-models-template.docx",
+          "bytes": 385111,
+          "sha256": "7ec6844f1ed6d1ffd48a01c64916fd4be679501b6264ead60711a48d5ebb8b91",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/logic-models-template.docx",
+          "source_export_sha256": "1c4b7fe890c5483e7287a00f05e6dd75d5edebed47291cda418f57f37ea823be",
+          "hyperlink_adjustments": [],
+          "preserved_content": "All original package parts remain byte-identical except the reviewed Word table-header flags, the core-properties package registration, and (for checklists) the template hyperlink relationship. The new core-properties part contains only a descriptive title. All body text, existing styles, images, image alternative text, and single-column entry tables are preserved.",
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/logic-models-template.docx",
+            "sha256": "1c4b7fe890c5483e7287a00f05e6dd75d5edebed47291cda418f57f37ea823be"
+          },
+          "edition_hyperlink_adjustments": [],
+          "structural_adjustments": {
+            "data_table_header_rows": [
+              {
+                "table": 3,
+                "columns": 6,
+                "header_labels": [
+                  "Resources/Inputs",
+                  "Activities",
+                  "Outputs",
+                  "Short-Term Outcomes",
+                  "Medium-Term Outcomes",
+                  "Long-Term Outcomes"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              }
+            ],
+            "core_title_added": "Logic Model Template",
+            "single_column_entry_tables_unchanged": [
+              1,
+              2
+            ],
+            "changed_package_parts": [
+              "word/document.xml",
+              "_rels/.rels",
+              "[Content_Types].xml"
+            ],
+            "added_package_parts": [
+              "docProps/core.xml"
+            ]
+          },
+          "verification": {
+            "rendered_pages": 2,
+            "renderer": "LibreOffice via documents/render_docx.py",
+            "every_rendered_page_visually_inspected": true,
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true,
+            "document_xml_unchanged_except_header_flags": true,
+            "existing_styles_images_and_alternative_text_preserved": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "logic-models-checklist",
+      "title": "Logic Models Checklist",
+      "kind": "checklist",
+      "tool": "logic-models",
+      "source": {
+        "provider": "Google Docs",
+        "url": "https://docs.google.com/document/d/1R07FmzC2DAom7B7wIh9daU824Q9BaxOFOCoJDrQC2TM",
+        "document_title": "03B_Logic Model Checklist",
+        "modified_at": "2026-11-11T17:57:12.285Z",
+        "retrieved_on": "2026-12-14"
+      },
+      "files": [
+        {
+          "format": "pdf",
+          "repository_path": "dist/resources/v1.0.1/logic-models-checklist.pdf",
+          "bytes": 86066,
+          "sha256": "003d0cded295a9797e857a5ff081945f8c3a73568864130bd10b9d24c30faf8c",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/logic-models-checklist.pdf",
+          "pages": 1,
+          "source_export_sha256": "26fb9231769299d09b2bc96e92b02eed869e0782c854c791e9b8daa603b3cfa3",
+          "body_text_unchanged": true,
+          "hyperlink_adjustments": [
+            {
+              "page": 1,
+              "from": "https://docs.google.com/document/d/133ZqsGkPntfBY6mOkD9D7OIqnWLSGJiDxdsfCGSV3wg/edit",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/logic-models-template.docx",
+              "purpose": "Link to the template in the same published edition"
+            },
+            {
+              "page": 1,
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/logic-models-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/logic-models-template.docx",
+              "purpose": "Link to the template in the same published edition"
+            }
+          ],
+          "layout_adjustment": null,
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/logic-models-checklist.pdf",
+            "sha256": "50e376070029d5d98ac656e9d58e1d4a3b300b363a517d112a8ddcd4de4baaa7"
+          },
+          "byte_identical_to_previous_edition": false,
+          "edition_hyperlink_adjustments": [
+            {
+              "page": 1,
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/logic-models-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/logic-models-template.docx",
+              "purpose": "Link to the template in the same published edition"
+            }
+          ],
+          "verification": {
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true
+          }
+        },
+        {
+          "format": "docx",
+          "repository_path": "dist/resources/v1.0.1/logic-models-checklist.docx",
+          "bytes": 385170,
+          "sha256": "59430a85e0e61128cfaa7850731b4b3403030df2d97efb3b2b536b70f8fbbfb6",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/logic-models-checklist.docx",
+          "source_export_sha256": "2a4f6cdd998fb74724aaa2230ef6da78bb9671ea119c24e8734aa3a6b4159edc",
+          "hyperlink_adjustments": [
+            {
+              "from": "https://docs.google.com/document/d/133ZqsGkPntfBY6mOkD9D7OIqnWLSGJiDxdsfCGSV3wg/edit",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/logic-models-template.docx",
+              "part": "word/_rels/document.xml.rels"
+            },
+            {
+              "part": "word/_rels/document.xml.rels",
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/logic-models-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/logic-models-template.docx"
+            }
+          ],
+          "preserved_content": "All original package parts remain byte-identical except the reviewed Word table-header flags, the core-properties package registration, and (for checklists) the template hyperlink relationship. The new core-properties part contains only a descriptive title. All body text, existing styles, images, image alternative text, and single-column entry tables are preserved.",
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/logic-models-checklist.docx",
+            "sha256": "8c5a41d444e42fd9b307616e382416e3c713d17c3cdd42af6a8d8599a3e03d25"
+          },
+          "edition_hyperlink_adjustments": [
+            {
+              "part": "word/_rels/document.xml.rels",
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/logic-models-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/logic-models-template.docx"
+            }
+          ],
+          "structural_adjustments": {
+            "data_table_header_rows": [
+              {
+                "table": 1,
+                "columns": 3,
+                "header_labels": [
+                  "Logic Model Component",
+                  "Questions to Consider",
+                  "Check"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              }
+            ],
+            "core_title_added": "Logic Model Checklist",
+            "single_column_entry_tables_unchanged": [],
+            "changed_package_parts": [
+              "word/document.xml",
+              "word/_rels/document.xml.rels",
+              "_rels/.rels",
+              "[Content_Types].xml"
+            ],
+            "added_package_parts": [
+              "docProps/core.xml"
+            ]
+          },
+          "verification": {
+            "rendered_pages": 1,
+            "renderer": "LibreOffice via documents/render_docx.py",
+            "every_rendered_page_visually_inspected": true,
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true,
+            "document_xml_unchanged_except_header_flags": true,
+            "existing_styles_images_and_alternative_text_preserved": true
+          }
+        },
+        {
+          "format": "markdown",
+          "repository_path": "resources/v1.0.1/text/logic-models-checklist.md",
+          "bytes": 2672,
+          "sha256": "aea8047f016f7110facf3d1654104cf0644eaedb2ceb4a602f2c6e0f57de38ec",
+          "repository_url": "https://github.com/jdbrot/continuous-Improvement-hub/blob/main/resources/v1.0.1/text/logic-models-checklist.md",
+          "source_export_sha256": "d78d70bf3adb21797840d7cfa08e1c05703ea593e7210db6b9c4fab27586d809",
+          "publication_adjustments": [
+            "Added edition, source, attribution and formatted-PDF references; resource wording preserved.",
+            "Updated the template hyperlink to the editable Word file in this published edition.",
+            "Updated the edition/date and formatted-PDF references to v1.0.1; retained the source last-modified date and resource wording.",
+            "Updated the existing published-template hyperlink from v1.0.0 to v1.0.1."
+          ],
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "resources/v1.0.0/text/logic-models-checklist.md",
+            "sha256": "ff394d1f412d5c11dbbefb1ec2992519b75ecbf3a04d889af2a88251e019c250"
+          }
+        }
+      ]
+    },
+    {
+      "id": "implementation-planning-field-guide",
+      "title": "Implementation Planning Field Guide",
+      "kind": "field-guide",
+      "tool": "implementation-planning",
+      "source": {
+        "provider": "Google Docs",
+        "url": "https://docs.google.com/document/d/1jzh_hWDSNZr_HFT4F0ysgDQ16pvinoOCG1HBACIowzM",
+        "document_title": "04_Implementation Planning Field Guide",
+        "modified_at": "2026-11-11T17:56:15.376Z",
+        "retrieved_on": "2026-12-14"
+      },
+      "files": [
+        {
+          "format": "pdf",
+          "repository_path": "dist/resources/v1.0.1/implementation-planning-field-guide.pdf",
+          "bytes": 96223,
+          "sha256": "16f2c52fe7bc919a5c4bde66aba5a2f3ee6c54113904379f59b0aef9d6eb8dea",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/implementation-planning-field-guide.pdf",
+          "pages": 2,
+          "source_export_sha256": "0d5901d94e06db4ef442b5d1b0537aa0c974c1fb2f3719fe65c6a2fa4ae9a1cf",
+          "body_text_unchanged": true,
+          "hyperlink_adjustments": [
+            {
+              "page": 2,
+              "from": "https://ci-resource-hub-prototype-jdb.jmdbrot.chatgpt.site/implementation-planning/",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/implementation-planning/"
+            },
+            {
+              "page": 2,
+              "from": "https://ci-resource-hub-prototype-jdb.jmdbrot.chatgpt.site/implementation-planning/",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/implementation-planning/"
+            }
+          ],
+          "layout_adjustment": {
+            "page": 2,
+            "element": "Creative Commons license graphic",
+            "old_top_pt": 180.47839,
+            "new_top_pt": 744.0,
+            "height_pt": 30,
+            "reason": "Clear text/table overlap or page-edge clipping"
+          },
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/implementation-planning-field-guide.pdf",
+            "sha256": "16f2c52fe7bc919a5c4bde66aba5a2f3ee6c54113904379f59b0aef9d6eb8dea"
+          },
+          "byte_identical_to_previous_edition": true,
+          "edition_hyperlink_adjustments": [],
+          "verification": {
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true
+          }
+        },
+        {
+          "format": "markdown",
+          "repository_path": "resources/v1.0.1/text/implementation-planning-field-guide.md",
+          "bytes": 3678,
+          "sha256": "30756d40dd06a241b8bd68e040d59a035a90d6ad84efc638ef39d263c1be2401",
+          "repository_url": "https://github.com/jdbrot/continuous-Improvement-hub/blob/main/resources/v1.0.1/text/implementation-planning-field-guide.md",
+          "source_export_sha256": "c7ec6193d9a6772308159bfe70f9b2a6596151f938f0e021790cfe512925a5fb",
+          "publication_adjustments": [
+            "Added edition, source, attribution and formatted-PDF references; resource wording preserved.",
+            "Updated the companion-site hyperlink to the matching GitHub Pages hub location.",
+            "Updated the edition/date and formatted-PDF references to v1.0.1; retained the source last-modified date and resource wording."
+          ],
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "resources/v1.0.0/text/implementation-planning-field-guide.md",
+            "sha256": "2d481c488cd5b2f6294c67e56891aaa406675a76f2125bf2e76c6cd9e20a541c"
+          }
+        }
+      ]
+    },
+    {
+      "id": "implementation-planning-template",
+      "title": "Implementation Planning Template",
+      "kind": "template",
+      "tool": "implementation-planning",
+      "source": {
+        "provider": "Google Docs",
+        "url": "https://docs.google.com/document/d/1zvgbwHPe2h5uWwC59GDfVbmsHPBjCkOekohI2iebEKM",
+        "document_title": "04A_Implementation Plan Template",
+        "modified_at": "2026-11-11T21:23:41.364Z",
+        "retrieved_on": "2026-12-14"
+      },
+      "files": [
+        {
+          "format": "pdf",
+          "repository_path": "dist/resources/v1.0.1/implementation-planning-template.pdf",
+          "bytes": 98433,
+          "sha256": "019c730c775f706a2ffb73cf29fe292e69c650f69a35d48e3009a76bdb1d1a9b",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/implementation-planning-template.pdf",
+          "pages": 2,
+          "source_export_sha256": "019c730c775f706a2ffb73cf29fe292e69c650f69a35d48e3009a76bdb1d1a9b",
+          "body_text_unchanged": true,
+          "hyperlink_adjustments": [],
+          "layout_adjustment": null,
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/implementation-planning-template.pdf",
+            "sha256": "019c730c775f706a2ffb73cf29fe292e69c650f69a35d48e3009a76bdb1d1a9b"
+          },
+          "byte_identical_to_previous_edition": true,
+          "edition_hyperlink_adjustments": [],
+          "verification": {
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true
+          }
+        },
+        {
+          "format": "docx",
+          "repository_path": "dist/resources/v1.0.1/implementation-planning-template.docx",
+          "bytes": 385766,
+          "sha256": "075fef8ec4ead68a49a79e696f8e476238d40c88ff85251038ae2ea766ad2aa2",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/implementation-planning-template.docx",
+          "source_export_sha256": "dc01318766dbe55e421ee976e0141cf8c51cc0f437551012f9fef32209e6c29c",
+          "hyperlink_adjustments": [],
+          "preserved_content": "All original package parts remain byte-identical except the reviewed Word table-header flags, the core-properties package registration, and (for checklists) the template hyperlink relationship. The new core-properties part contains only a descriptive title. All body text, existing styles, images, image alternative text, and single-column entry tables are preserved.",
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/implementation-planning-template.docx",
+            "sha256": "dc01318766dbe55e421ee976e0141cf8c51cc0f437551012f9fef32209e6c29c"
+          },
+          "edition_hyperlink_adjustments": [],
+          "structural_adjustments": {
+            "data_table_header_rows": [
+              {
+                "table": 3,
+                "columns": 5,
+                "header_labels": [
+                  "Task",
+                  "Responsible Party",
+                  "Timeline",
+                  "Resources Needed",
+                  "Progress Indicators"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              },
+              {
+                "table": 4,
+                "columns": 4,
+                "header_labels": [
+                  "Milestone",
+                  "Due Date",
+                  "Responsible Party",
+                  "Notes"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              },
+              {
+                "table": 5,
+                "columns": 4,
+                "header_labels": [
+                  "Resource",
+                  "Allocated To",
+                  "Purpose",
+                  "Notes"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              },
+              {
+                "table": 6,
+                "columns": 4,
+                "header_labels": [
+                  "Progress Indicator",
+                  "Frequency of Monitoring",
+                  "Responsible Party",
+                  "Notes"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              }
+            ],
+            "core_title_added": "Implementation Plan Template",
+            "single_column_entry_tables_unchanged": [
+              1,
+              2
+            ],
+            "changed_package_parts": [
+              "word/document.xml",
+              "_rels/.rels",
+              "[Content_Types].xml"
+            ],
+            "added_package_parts": [
+              "docProps/core.xml"
+            ]
+          },
+          "verification": {
+            "rendered_pages": 2,
+            "renderer": "LibreOffice via documents/render_docx.py",
+            "every_rendered_page_visually_inspected": true,
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true,
+            "document_xml_unchanged_except_header_flags": true,
+            "existing_styles_images_and_alternative_text_preserved": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "implementation-planning-checklist",
+      "title": "Implementation Planning Checklist",
+      "kind": "checklist",
+      "tool": "implementation-planning",
+      "source": {
+        "provider": "Google Docs",
+        "url": "https://docs.google.com/document/d/1cBHrL7rJcgs-GV9hlAFN5KNHeTA4K7h-vEu2jb91dRw",
+        "document_title": "04B_Implementation Plan Checklist",
+        "modified_at": "2026-11-11T17:53:04.025Z",
+        "retrieved_on": "2026-12-14"
+      },
+      "files": [
+        {
+          "format": "pdf",
+          "repository_path": "dist/resources/v1.0.1/implementation-planning-checklist.pdf",
+          "bytes": 78992,
+          "sha256": "76909dc7d7eee01645e2a98b617bb1b55457b319a454f7fdf3e0d3972e089127",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/implementation-planning-checklist.pdf",
+          "pages": 1,
+          "source_export_sha256": "664088c4ed92315e2d9081317f2e29bac108287898ca36a447166cb657c0d5fd",
+          "body_text_unchanged": true,
+          "hyperlink_adjustments": [
+            {
+              "page": 1,
+              "from": "https://docs.google.com/document/d/1zvgbwHPe2h5uWwC59GDfVbmsHPBjCkOekohI2iebEKM/edit",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/implementation-planning-template.docx",
+              "purpose": "Link to the template in the same published edition"
+            },
+            {
+              "page": 1,
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/implementation-planning-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/implementation-planning-template.docx",
+              "purpose": "Link to the template in the same published edition"
+            }
+          ],
+          "layout_adjustment": null,
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/implementation-planning-checklist.pdf",
+            "sha256": "fd447e472428026b6e8d53675eb0516b8f1db313fb26fe9b6a1053584ba52eb2"
+          },
+          "byte_identical_to_previous_edition": false,
+          "edition_hyperlink_adjustments": [
+            {
+              "page": 1,
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/implementation-planning-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/implementation-planning-template.docx",
+              "purpose": "Link to the template in the same published edition"
+            }
+          ],
+          "verification": {
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true
+          }
+        },
+        {
+          "format": "docx",
+          "repository_path": "dist/resources/v1.0.1/implementation-planning-checklist.docx",
+          "bytes": 384711,
+          "sha256": "6a035e3137d8c9dc138e862021cdf79f32f284ad1e0bf0761a77f2ef4fda1a0c",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/implementation-planning-checklist.docx",
+          "source_export_sha256": "0724ef5dcfc5a56a1a6b7bc8418513e630e6296f50b22e35fa073a675c0cf633",
+          "hyperlink_adjustments": [
+            {
+              "from": "https://docs.google.com/document/d/1zvgbwHPe2h5uWwC59GDfVbmsHPBjCkOekohI2iebEKM/edit",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/implementation-planning-template.docx",
+              "part": "word/_rels/document.xml.rels"
+            },
+            {
+              "part": "word/_rels/document.xml.rels",
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/implementation-planning-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/implementation-planning-template.docx"
+            }
+          ],
+          "preserved_content": "All original package parts remain byte-identical except the reviewed Word table-header flags, the core-properties package registration, and (for checklists) the template hyperlink relationship. The new core-properties part contains only a descriptive title. All body text, existing styles, images, image alternative text, and single-column entry tables are preserved.",
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/implementation-planning-checklist.docx",
+            "sha256": "b9559c5e4f0a77820eb9ece14eb198334ed93aa6c8d4ae0d8f056248b56ee752"
+          },
+          "edition_hyperlink_adjustments": [
+            {
+              "part": "word/_rels/document.xml.rels",
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/implementation-planning-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/implementation-planning-template.docx"
+            }
+          ],
+          "structural_adjustments": {
+            "data_table_header_rows": [
+              {
+                "table": 1,
+                "columns": 3,
+                "header_labels": [
+                  "Implementation Plan Component",
+                  "Questions to Consider",
+                  "Check"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              }
+            ],
+            "core_title_added": "Implementation Plan Checklist",
+            "single_column_entry_tables_unchanged": [],
+            "changed_package_parts": [
+              "word/document.xml",
+              "word/_rels/document.xml.rels",
+              "_rels/.rels",
+              "[Content_Types].xml"
+            ],
+            "added_package_parts": [
+              "docProps/core.xml"
+            ]
+          },
+          "verification": {
+            "rendered_pages": 1,
+            "renderer": "LibreOffice via documents/render_docx.py",
+            "every_rendered_page_visually_inspected": true,
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true,
+            "document_xml_unchanged_except_header_flags": true,
+            "existing_styles_images_and_alternative_text_preserved": true
+          }
+        },
+        {
+          "format": "markdown",
+          "repository_path": "resources/v1.0.1/text/implementation-planning-checklist.md",
+          "bytes": 1897,
+          "sha256": "ce4000f4fafd3c0c31d071412f16c5469a66f0bba7a90ce3cc02982eba3409e7",
+          "repository_url": "https://github.com/jdbrot/continuous-Improvement-hub/blob/main/resources/v1.0.1/text/implementation-planning-checklist.md",
+          "source_export_sha256": "38ac8ea7532038d8fee399721ff00dd4f68e0dcac930275b01344505bd2483e0",
+          "publication_adjustments": [
+            "Added edition, source, attribution and formatted-PDF references; resource wording preserved.",
+            "Updated the template hyperlink to the editable Word file in this published edition.",
+            "Updated the edition/date and formatted-PDF references to v1.0.1; retained the source last-modified date and resource wording.",
+            "Updated the existing published-template hyperlink from v1.0.0 to v1.0.1."
+          ],
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "resources/v1.0.0/text/implementation-planning-checklist.md",
+            "sha256": "eb73d2ceb987355f71f4a25032e5a3d9c9c123835c9f4b8de7f2e18acfa09229"
+          }
+        }
+      ]
+    },
+    {
+      "id": "evaluation-planning-field-guide",
+      "title": "Evaluation Planning Field Guide",
+      "kind": "field-guide",
+      "tool": "evaluation-planning",
+      "source": {
+        "provider": "Google Docs",
+        "url": "https://docs.google.com/document/d/1FlgzZOfzT-DnmBkTFsMh5n_j_EGrDLYaM0YfWbGgT0A",
+        "document_title": "05_Evaluation Planning Field Guide",
+        "modified_at": "2026-11-11T18:07:07.640Z",
+        "retrieved_on": "2026-12-14"
+      },
+      "files": [
+        {
+          "format": "pdf",
+          "repository_path": "dist/resources/v1.0.1/evaluation-planning-field-guide.pdf",
+          "bytes": 98180,
+          "sha256": "c1668d44022fc2f41ffc82c5ba0cc51c462e3eec7a813a5ae298dd6077d3b799",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/evaluation-planning-field-guide.pdf",
+          "pages": 2,
+          "source_export_sha256": "72dc2960809bd0918c655dad4252b008c0dcbf62dccebf2785002463a8a71d3d",
+          "body_text_unchanged": true,
+          "hyperlink_adjustments": [
+            {
+              "page": 2,
+              "from": "https://ci-resource-hub-prototype-jdb.jmdbrot.chatgpt.site/evaluation-planning/",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/evaluation-planning/"
+            }
+          ],
+          "layout_adjustment": {
+            "page": 2,
+            "element": "Creative Commons license graphic",
+            "old_top_pt": 775.04126,
+            "new_top_pt": 744.0,
+            "height_pt": 30,
+            "reason": "Clear text/table overlap or page-edge clipping"
+          },
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/evaluation-planning-field-guide.pdf",
+            "sha256": "c1668d44022fc2f41ffc82c5ba0cc51c462e3eec7a813a5ae298dd6077d3b799"
+          },
+          "byte_identical_to_previous_edition": true,
+          "edition_hyperlink_adjustments": [],
+          "verification": {
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true
+          }
+        },
+        {
+          "format": "markdown",
+          "repository_path": "resources/v1.0.1/text/evaluation-planning-field-guide.md",
+          "bytes": 3978,
+          "sha256": "fac62a9176b4f9ed998444b011b60c024c65b61391400960b88e05fc049c2cf6",
+          "repository_url": "https://github.com/jdbrot/continuous-Improvement-hub/blob/main/resources/v1.0.1/text/evaluation-planning-field-guide.md",
+          "source_export_sha256": "b022805bdbbc932a84b2a79db764246632f4cae2053d59bd7551d7f7a9fd8a03",
+          "publication_adjustments": [
+            "Added edition, source, attribution and formatted-PDF references; resource wording preserved.",
+            "Updated the companion-site hyperlink to the matching GitHub Pages hub location.",
+            "Updated the edition/date and formatted-PDF references to v1.0.1; retained the source last-modified date and resource wording."
+          ],
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "resources/v1.0.0/text/evaluation-planning-field-guide.md",
+            "sha256": "da1deeac47fa3221f30a25ee09bb67d18c08235c096d900fe0b41eeca19410b0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "evaluation-planning-template",
+      "title": "Evaluation Planning Template",
+      "kind": "template",
+      "tool": "evaluation-planning",
+      "source": {
+        "provider": "Google Docs",
+        "url": "https://docs.google.com/document/d/1f1TXz_qMTzeGh8WIqbRKyRAzGeDrqLNOoMtGDno261E",
+        "document_title": "05A_Evaluation Plan Template with Illustrative Examples",
+        "modified_at": "2026-11-11T21:57:10.844Z",
+        "retrieved_on": "2026-12-14"
+      },
+      "files": [
+        {
+          "format": "pdf",
+          "repository_path": "dist/resources/v1.0.1/evaluation-planning-template.pdf",
+          "bytes": 122327,
+          "sha256": "417131506bd3e6b07b99602d4591c204443825bfef96464b3107e5dd899d6994",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/evaluation-planning-template.pdf",
+          "pages": 4,
+          "source_export_sha256": "417131506bd3e6b07b99602d4591c204443825bfef96464b3107e5dd899d6994",
+          "body_text_unchanged": true,
+          "hyperlink_adjustments": [],
+          "layout_adjustment": null,
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/evaluation-planning-template.pdf",
+            "sha256": "417131506bd3e6b07b99602d4591c204443825bfef96464b3107e5dd899d6994"
+          },
+          "byte_identical_to_previous_edition": true,
+          "edition_hyperlink_adjustments": [],
+          "verification": {
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true
+          }
+        },
+        {
+          "format": "docx",
+          "repository_path": "dist/resources/v1.0.1/evaluation-planning-template.docx",
+          "bytes": 387384,
+          "sha256": "c880460f458102c4308fc12637db2d279fa832d6dbfd359b59ea56e96e4a23ac",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/evaluation-planning-template.docx",
+          "source_export_sha256": "1c8a56c17dbe08688a00e48f32933bbc6ab903649998a8c8bf91d2e92cea93c1",
+          "hyperlink_adjustments": [],
+          "preserved_content": "All original package parts remain byte-identical except the reviewed Word table-header flags, the core-properties package registration, and (for checklists) the template hyperlink relationship. The new core-properties part contains only a descriptive title. All body text, existing styles, images, image alternative text, and single-column entry tables are preserved.",
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/evaluation-planning-template.docx",
+            "sha256": "1c8a56c17dbe08688a00e48f32933bbc6ab903649998a8c8bf91d2e92cea93c1"
+          },
+          "edition_hyperlink_adjustments": [],
+          "structural_adjustments": {
+            "data_table_header_rows": [
+              {
+                "table": 3,
+                "columns": 3,
+                "header_labels": [
+                  "Evaluation Goal",
+                  "Purpose",
+                  "Connection to TOA/Outcomes"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              },
+              {
+                "table": 4,
+                "columns": 3,
+                "header_labels": [
+                  "Evaluation Question",
+                  "Type of Evaluation (Formative/Developmental vs. Summative/Outcome)",
+                  "Related Outcomes"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              },
+              {
+                "table": 5,
+                "columns": 4,
+                "header_labels": [
+                  "Outcome/Question",
+                  "Indicator",
+                  "Metric/Target",
+                  "Data Source"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              },
+              {
+                "table": 6,
+                "columns": 4,
+                "header_labels": [
+                  "Data Type",
+                  "Collection Method",
+                  "Frequency",
+                  "Responsible Party"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              },
+              {
+                "table": 7,
+                "columns": 3,
+                "header_labels": [
+                  "Data Source",
+                  "Analysis Method",
+                  "Interpretation Notes"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              },
+              {
+                "table": 8,
+                "columns": 4,
+                "header_labels": [
+                  "Audience",
+                  "Format",
+                  "Frequency",
+                  "Purpose/Use"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              }
+            ],
+            "core_title_added": "Evaluation Plan Template with Illustrative Examples",
+            "single_column_entry_tables_unchanged": [
+              1,
+              2,
+              9
+            ],
+            "changed_package_parts": [
+              "word/document.xml",
+              "_rels/.rels",
+              "[Content_Types].xml"
+            ],
+            "added_package_parts": [
+              "docProps/core.xml"
+            ]
+          },
+          "verification": {
+            "rendered_pages": 4,
+            "renderer": "LibreOffice via documents/render_docx.py",
+            "every_rendered_page_visually_inspected": true,
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true,
+            "document_xml_unchanged_except_header_flags": true,
+            "existing_styles_images_and_alternative_text_preserved": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "evaluation-planning-checklist",
+      "title": "Evaluation Planning Checklist",
+      "kind": "checklist",
+      "tool": "evaluation-planning",
+      "source": {
+        "provider": "Google Docs",
+        "url": "https://docs.google.com/document/d/1kkipibOTNKvnVtsPnXjj-Su-4MQ_iFbTN8FEDdwLTnc",
+        "document_title": "05B_Evaluation Planning Checklist",
+        "modified_at": "2026-11-11T17:57:21.130Z",
+        "retrieved_on": "2026-12-14"
+      },
+      "files": [
+        {
+          "format": "pdf",
+          "repository_path": "dist/resources/v1.0.1/evaluation-planning-checklist.pdf",
+          "bytes": 83007,
+          "sha256": "8321c9f995fcc751514b04e27c22a24b654fee79cc589bfab29bea29ed8b4fd3",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/evaluation-planning-checklist.pdf",
+          "pages": 1,
+          "source_export_sha256": "c994e37d5accbe7c5dbaef02d4e0ff22c653129f9e851f76534be83baa61f3bf",
+          "body_text_unchanged": true,
+          "hyperlink_adjustments": [
+            {
+              "page": 1,
+              "from": "https://docs.google.com/document/d/1f1TXz_qMTzeGh8WIqbRKyRAzGeDrqLNOoMtGDno261E/edit",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/evaluation-planning-template.docx",
+              "purpose": "Link to the template in the same published edition"
+            },
+            {
+              "page": 1,
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/evaluation-planning-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/evaluation-planning-template.docx",
+              "purpose": "Link to the template in the same published edition"
+            }
+          ],
+          "layout_adjustment": null,
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/evaluation-planning-checklist.pdf",
+            "sha256": "5961e4f0becb14469e29f602cecec2e06058d418798fb82fb2b25c2df04455ed"
+          },
+          "byte_identical_to_previous_edition": false,
+          "edition_hyperlink_adjustments": [
+            {
+              "page": 1,
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/evaluation-planning-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/evaluation-planning-template.docx",
+              "purpose": "Link to the template in the same published edition"
+            }
+          ],
+          "verification": {
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true
+          }
+        },
+        {
+          "format": "docx",
+          "repository_path": "dist/resources/v1.0.1/evaluation-planning-checklist.docx",
+          "bytes": 385054,
+          "sha256": "848610892caa68c6e50c8b9691713a2f5d7e23b0194e07f482cc1b99a0c22d57",
+          "public_url": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/evaluation-planning-checklist.docx",
+          "source_export_sha256": "b48ddd07e741c31685881b0f9bbc78b3ae0baeccd0a7ddae916336f62d23b9cd",
+          "hyperlink_adjustments": [
+            {
+              "from": "https://docs.google.com/document/d/1f1TXz_qMTzeGh8WIqbRKyRAzGeDrqLNOoMtGDno261E/edit",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/evaluation-planning-template.docx",
+              "part": "word/_rels/document.xml.rels"
+            },
+            {
+              "part": "word/_rels/document.xml.rels",
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/evaluation-planning-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/evaluation-planning-template.docx"
+            }
+          ],
+          "preserved_content": "All original package parts remain byte-identical except the reviewed Word table-header flags, the core-properties package registration, and (for checklists) the template hyperlink relationship. The new core-properties part contains only a descriptive title. All body text, existing styles, images, image alternative text, and single-column entry tables are preserved.",
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "dist/resources/v1.0.0/evaluation-planning-checklist.docx",
+            "sha256": "b02e851b3897e4c50e96e97c4918fbd89ec1c003244ad87086d1f48ce2eae56a"
+          },
+          "edition_hyperlink_adjustments": [
+            {
+              "part": "word/_rels/document.xml.rels",
+              "from": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.0/evaluation-planning-template.docx",
+              "to": "https://jdbrot.github.io/continuous-Improvement-hub/resources/v1.0.1/evaluation-planning-template.docx"
+            }
+          ],
+          "structural_adjustments": {
+            "data_table_header_rows": [
+              {
+                "table": 1,
+                "columns": 3,
+                "header_labels": [
+                  "Evaluation Plan Component",
+                  "Questions to Consider",
+                  "Check"
+                ],
+                "tblHeader": true,
+                "tblLook_firstRow": true
+              }
+            ],
+            "core_title_added": "Evaluation Planning Checklist",
+            "single_column_entry_tables_unchanged": [],
+            "changed_package_parts": [
+              "word/document.xml",
+              "word/_rels/document.xml.rels",
+              "_rels/.rels",
+              "[Content_Types].xml"
+            ],
+            "added_package_parts": [
+              "docProps/core.xml"
+            ]
+          },
+          "verification": {
+            "rendered_pages": 1,
+            "renderer": "LibreOffice via documents/render_docx.py",
+            "every_rendered_page_visually_inspected": true,
+            "page_count_unchanged": true,
+            "per_page_extracted_text_unchanged": true,
+            "per_page_render_pixels_unchanged_at_110_dpi": true,
+            "document_xml_unchanged_except_header_flags": true,
+            "existing_styles_images_and_alternative_text_preserved": true
+          }
+        },
+        {
+          "format": "markdown",
+          "repository_path": "resources/v1.0.1/text/evaluation-planning-checklist.md",
+          "bytes": 2402,
+          "sha256": "2aef9429b59a2586f271ac0e85b4b2d363c3a57f17e12fbbef4c69e4de7ec8ac",
+          "repository_url": "https://github.com/jdbrot/continuous-Improvement-hub/blob/main/resources/v1.0.1/text/evaluation-planning-checklist.md",
+          "source_export_sha256": "b43833d8e2775dd103e8a2687d50caa1f91641163e4c46797cd8be04932cdfa9",
+          "publication_adjustments": [
+            "Added edition, source, attribution and formatted-PDF references; resource wording preserved.",
+            "Updated the template hyperlink to the editable Word file in this published edition.",
+            "Updated the edition/date and formatted-PDF references to v1.0.1; retained the source last-modified date and resource wording.",
+            "Updated the existing published-template hyperlink from v1.0.0 to v1.0.1."
+          ],
+          "derived_from": {
+            "edition": "1.0.0",
+            "repository_path": "resources/v1.0.0/text/evaluation-planning-checklist.md",
+            "sha256": "2dc441b7bd4299dceb882c9288afd77a316a1a2bcded822b840d5dce2a0edc78"
+          }
+        }
+      ]
+    }
+  ],
+  "derived_from": {
+    "edition": "1.0.0",
+    "manifest_path": "resources/v1.0.0/manifest.json",
+    "manifest_sha256": "8e66ce905ebe9acbb902b41431e5f4fa6dae9e1b4781cf4d21dc75ef18127ab2",
+    "commit": "dc0f94d2b96756f445a57fd579006e1032183fbe"
+  },
+  "edition_changes": {
+    "word_data_table_header_rows": 18,
+    "word_titles_added": 8,
+    "word_single_column_entry_tables_preserved": 12,
+    "checklist_template_links_updated": {
+      "pdf": 4,
+      "docx": 4,
+      "markdown": 4
+    },
+    "pdf_files_byte_identical_to_previous_edition": 9,
+    "markdown_snapshot_edition_references_updated": 9
+  },
+  "verification_scope": {
+    "word": "All eight files were opened with a DOCX parser and rendered with LibreOffice via the documents skill renderer. All 16 pages were visually inspected and compared to the previous edition; page count, per-page extracted text and rendered pixels at 110 dpi are unchanged.",
+    "pdf": "All 13 files retain 30 pages and the previous edition's extracted text and rendered pixels at 110 dpi. Existing tagging, language and title metadata are retained. Nine PDFs are byte-identical; four checklist PDFs contain only incremental updates to their existing template-link annotations.",
+    "preservation": "All 31 files under the two v1.0.0 directories retain their original SHA-256 values. Word package comparison confirms that only the declared parts changed; styles, images, image alternative text and body wording are preserved.",
+    "limits": "These structural and visual checks do not establish WCAG or PDF/UA conformance. No screen-reader test or full manual reading-order, heading-hierarchy or table-header-association review was performed for this edition."
+  }
+}
