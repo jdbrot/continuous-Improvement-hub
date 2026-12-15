@@ -10,7 +10,7 @@
     },
     {
       "edition": "1.0.1",
-      "publication_commit": "current",
+      "publication_commit": "dffafd6f65005914340499d6355de6af13361d8c",
       "notes": "resources/release-notes/v1.0.1.md"
     }
   ]

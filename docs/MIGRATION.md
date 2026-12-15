@@ -35,14 +35,18 @@ Link **current hub** to the GitHub Pages address and **GitHub** to the repositor
 
 ## Release record status
 
-The December 15 update is live on GitHub Pages. The [publication workflow](https://github.com/jdbrot/continuous-Improvement-hub/actions/runs/49590036350) completed its build and deployment jobs successfully. Its separate release-recording job created the [edition 1.0.1 Release](https://github.com/jdbrot/continuous-Improvement-hub/releases/tag/resources-v1.0.1), then stopped when GitHub returned HTTP 403 for the historical 1.0.0 Release request. That release-job failure did not undo the successful website deployment.
+Both published resource editions have verified tags and stable GitHub Releases. Edition 1.0.1 remains the latest Release.
+
+The [original publication workflow](https://github.com/jdbrot/continuous-Improvement-hub/actions/runs/49590036350) successfully built and deployed the December 15 website update and created the edition 1.0.1 Release. Its release-recording job then stopped when GitHub returned HTTP 403 for the historical 1.0.0 Release request. The historical record was subsequently created and verified through the signed-in repository owner's session at the original publication commit. The earlier workflow retains its historical failure result; that failure did not undo the successful website deployment.
 
 | Edition | Tag and Release status | Publication commit |
 | --- | --- | --- |
-| 1.0.1 | Created and verified. | `dffafd6f65005914340499d6355de6af13361d8c` |
-| 1.0.0 | Prepared; creation awaits an authorized account. Published files remain available unchanged. | `dc0f94d2b96756f445a57fd579006e1032183fbe` |
+| 1.0.1 | [Created and verified; latest Release](https://github.com/jdbrot/continuous-Improvement-hub/releases/tag/resources-v1.0.1). | `dffafd6f65005914340499d6355de6af13361d8c` |
+| 1.0.0 | [Created and verified](https://github.com/jdbrot/continuous-Improvement-hub/releases/tag/resources-v1.0.0). Original published files remain unchanged. | `dc0f94d2b96756f445a57fd579006e1032183fbe` |
 
-To finish the historical record, create `resources-v1.0.0` at the exact original commit above and publish a non-prerelease GitHub Release using [the prepared notes](../resources/release-notes/v1.0.0.md). Keep edition 1.0.1 marked as the latest Release. Do not substitute the current branch head for the historical target or move an existing edition tag. Verify the resulting tag and Release before updating this status.
+The release registry pins both editions to these publication commits. Future website changes preserve their existing tags and Releases.
+
+The prepared Google Sites notice still awaits editor sign-in and has not been published.
 
 ## Maintenance
 
