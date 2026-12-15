@@ -44,7 +44,7 @@ The [original publication workflow](https://github.com/jdbrot/continuous-Improve
 | 1.0.1 | [Created and verified; latest Release](https://github.com/jdbrot/continuous-Improvement-hub/releases/tag/resources-v1.0.1). | `dffafd6f65005914340499d6355de6af13361d8c` |
 | 1.0.0 | [Created and verified](https://github.com/jdbrot/continuous-Improvement-hub/releases/tag/resources-v1.0.0). Original published files remain unchanged. | `dc0f94d2b96756f445a57fd579006e1032183fbe` |
 
-The release registry pins both editions to these publication commits. Future website changes preserve their existing tags and Releases.
+The release registry pins both editions to these publication commits. The [follow-up publication workflow](https://github.com/jdbrot/continuous-Improvement-hub/actions/runs/49606052567) completed all three jobs successfully: validation/build, GitHub Pages deployment, and release verification. Both existing edition tags and Releases were preserved. Future website changes preserve these publication records.
 
 The prepared Google Sites notice still awaits editor sign-in and has not been published.
 
